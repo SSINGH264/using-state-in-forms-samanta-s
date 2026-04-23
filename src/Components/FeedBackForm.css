@@ -1,0 +1,16 @@
+.input-form{
+    display : flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.container-form{
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    border: 2px solid burlywood;
+    border-radius: 6px;
+    background-color:mistyrose
+
+}
+
